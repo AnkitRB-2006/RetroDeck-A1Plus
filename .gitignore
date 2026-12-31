@@ -1,0 +1,19 @@
+# Local credentials, build artifacts and private material
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.properties
+local.properties
+.env
+build/
+*.class
+classes/
+*.dex
+*.jar
+*.zip
+*.apk
+!release/RetroDeckVinyl.apk
+.DS_Store
+Thumbs.db
