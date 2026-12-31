@@ -1,4 +1,4 @@
-# Installation guide ? Retro Deck v1.1
+# Installation guide - Retro Deck v1.1
 
 ## Requirements
 
@@ -9,10 +9,10 @@
 
 No rooting, bootloader unlocking, factory reset, Google account or network access is required on the phone. Back up irreplaceable media before working with an old storage card.
 
-## Method A ? ADB (recommended)
+## Method A - ADB (recommended)
 
 1. Extract Google's official Windows Platform-Tools and open PowerShell in the extracted `platform-tools` folder.
-2. On the phone, open **Settings ? Applications ? Development ? USB debugging** and enable it. The path is for this old Android version.
+2. On the phone, open **Settings > Applications > Development > USB debugging** and enable it. The path is for this old Android version.
 3. Connect the A1+ with a micro-USB data cable. Check for a connected device:
    ```powershell
    .\adb.exe devices -l
@@ -32,22 +32,22 @@ No rooting, bootloader unlocking, factory reset, Google account or network acces
    ```
 6. Press Home and choose **Retro Deck**. Tick the default checkbox only if you want it as your main home screen.
 
-## Method B ? install from the microSD card
+## Method B - install from the microSD card
 
-If you prefer not to use ADB, copy the signed APK to your microSD, safely eject it from the PC, disable USB mass storage on the phone, then open the APK using a compatible installed file manager. On Android 2.3, enabling **Settings ? Applications ? Unknown sources** may be required. Turn that setting off again afterwards. Do not install APKs from untrusted sources.
+If you prefer not to use ADB, copy the signed APK to your microSD, safely eject it from the PC, disable USB mass storage on the phone, then open the APK using a compatible installed file manager. On Android 2.3, enabling **Settings > Applications > Unknown sources** may be required. Turn that setting off again afterwards. Do not install APKs from untrusted sources.
 
 ## Add and play local songs
 
 1. Enable USB mass storage, or use a microSD card reader.
 2. Create a folder named `Music` at the card's root and copy your legally obtained MP3 files into it. MP3 is recommended; other formats depend on the device's codecs.
 3. Safely eject the removable drive in Windows. Turn off USB mass storage on the phone so Android can mount the card.
-4. Open Retro Deck ? **LIBRARY** ? **Rescan**, then select a track.
+4. Open Retro Deck > **LIBRARY** > **Rescan**, then select a track.
 5. The record rotates while playback is active. The centre shows the embedded picture (ID3 APIC/PIC) or indexed album art when available, otherwise a vintage fallback label.
 6. Use the transport buttons: previous, -10 seconds, play/pause, +10 seconds, next. Tap the progress bar to seek. Physical volume keys adjust music volume.
 
 ## Restore the normal home screen
 
-Use **MENU ? Open original home** to access the stock launcher. For permanent restoration, open Android Settings ? Applications ? Manage applications ? Retro Deck ? Clear defaults, then press Home and choose the original launcher.
+Use **MENU > Open original home** to access the stock launcher. For permanent restoration, open Android Settings > Applications > Manage applications > Retro Deck > Clear defaults, then press Home and choose the original launcher.
 
 To uninstall only this app:
 ```powershell

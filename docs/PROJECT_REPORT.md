@@ -24,7 +24,7 @@ Out of scope: downloading or exporting protected streaming catalogues, native Bl
 | CPU/board | Spreadtrum SP6820A, ARMv7 |
 | RAM | 256 MB nominal; approximately 207 MiB reported to Linux |
 | Operating system | Android 2.3.6; reported API level 8 |
-| Display | 320 ? 480 |
+| Display | 320 x 480 |
 | Storage | 8 GB microSD was observed; use a compatible mounted card |
 | Development | Java, Android API 8, build-tools 28.0.3 and ADB |
 | APK | Signed v1/JAR; approximately 25 KB; package com.ankit.retrodeck |
@@ -44,7 +44,7 @@ Out of scope: downloading or exporting protected streaming catalogues, native Bl
 DeckActivity draws the interface and dispatches commands. PlayerService enumerates local audio and manages playback via MediaPlayer, audio focus, and a notification-based foreground service. AlbumArt reads an embedded picture or indexed album art and decodes a bounded, small bitmap asynchronously. There is no network permission or server dependency.
 
 ## 6. Interface and features
-The original cassette design was converted into a black vinyl player in version 1.1. Disc geometry and concentric grooves are drawn using native Canvas primitives. The centre label and embedded artwork rotate at approximately 33? rpm while playback is active; the stylus moves inward as progress advances. The existing title display, track progress, transport controls, library and menu remain unchanged. The design uses warm wood tones, amber transport accents and a dark background to evoke a turntable.
+The original cassette design was converted into a black vinyl player in version 1.1. Disc geometry and concentric grooves are drawn using native Canvas primitives. The centre label and embedded artwork rotate at approximately 33 1/3 rpm while playback is active; the stylus moves inward as progress advances. The existing title display, track progress, transport controls, library and menu remain unchanged. The design uses warm wood tones, amber transport accents and a dark background to evoke a turntable.
 
 [Actual screen capture](../screenshots/retro-deck-v1.1.png) shows the interface with no loaded audio because USB storage was active at the time of capture.
 
@@ -67,7 +67,7 @@ Use the signed APK and Google's official ADB tools. Enable USB debugging on the 
 | APK v1 signature verification | Passed |
 | Original APK install and launch on A1+ | Passed |
 | In-place vinyl update install and launch | Passed |
-| 320?480 UI screenshot and control positions | Passed |
+| 320 x 480 UI screenshot and control positions | Passed |
 | Home chooser lists Retro Deck | Observed in v1; setting default not independently confirmed |
 | Original playback service unchanged during vinyl update | Verified using unchanged source SHA-256 |
 | End-to-end playback and actual embedded picture | Pending mounted local audio; not independently verified on final build |

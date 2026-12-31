@@ -1,4 +1,4 @@
-# Retro Deck ? Karbonn A1+ Vinyl Music Player
+# Retro Deck - Karbonn A1+ Vinyl Music Player
 
 > An offline, vintage turntable-style Android music player for a 2012-era smartphone.
 
@@ -23,7 +23,7 @@ Retro Deck repurposes the Karbonn A1+ as a dedicated music player without rootin
 
 Download [RetroDeckVinyl.apk](release/RetroDeckVinyl.apk). Then follow the [installation guide](docs/INSTALL.md). This APK is the same signed build installed on the tested A1+.
 
-1. On the phone: Settings ? Applications ? Development ? USB debugging.
+1. On the phone: Settings > Applications > Development > USB debugging.
 2. Connect the phone with a data-capable micro-USB cable.
 3. Install Google's [Android Platform-Tools](https://developer.android.com/tools/releases/platform-tools) on your computer and run:
    ```powershell
@@ -59,7 +59,7 @@ See [build instructions](docs/BUILD.md). A verified original Android API 8 platf
 
 ## Verified device and limitations
 
-The installed phone reports **Karbonn A1+, Spreadtrum SP6820A, Android 2.3.6, API 8, ARMv7 and 320?480 display**. The actual device accepted both the original and vinyl update, and the displayed turntable and home chooser were inspected. Playback and embedded cover art with actual files were not independently exercised in the final vinyl build because the microSD was exposed to the computer in USB storage mode. The app is designed for local audio, not live Bluetooth reception or YouTube Music.
+The installed phone reports **Karbonn A1+, Spreadtrum SP6820A, Android 2.3.6, API 8, ARMv7 and 320 x 480 display**. The actual device accepted both the original and vinyl update, and the displayed turntable and home chooser were inspected. Playback and embedded cover art with actual files were not independently exercised in the final vinyl build because the microSD was exposed to the computer in USB storage mode. The app is designed for local audio, not live Bluetooth reception or YouTube Music.
 
 No copyrighted tracks, user account details, personal files, device serial numbers, firmware backups, SDK binaries or private signing keys are included in this repository.
 
